@@ -1,0 +1,62 @@
+{
+    "araclar": [
+        {
+            "arac_id": "V01",
+            "marka": "Mercedes",
+            "model": "S-Class",
+            "tip": "Lüks",
+            "kilometre": 15000,
+            "saatlik_ucret": 1200,
+            "musait_mi": true
+        },
+        {
+            "arac_id": "V02",
+            "marka": "BMW",
+            "model": "M4",
+            "tip": "Spor",
+            "kilometre": 8000,
+            "saatlik_ucret": 1500,
+            "musait_mi": true
+        },
+        {
+            "arac_id": "V03",
+            "marka": "Tesla",
+            "model": "Model 3",
+            "tip": "Elektrikli",
+            "kilometre": 5000,
+            "saatlik_ucret": 900,
+            "musait_mi": true
+        },
+        {
+            "arac_id": "V04",
+            "marka": "Porsche",
+            "model": "Cayenne",
+            "tip": "SUV",
+            "kilometre": 20000,
+            "saatlik_ucret": 1800,
+            "musait_mi": true
+        }
+    ],
+    "kullanicilar": [
+        {
+            "kullanici_id": "U01",
+            "ad": "Ahmet Yılmaz",
+            "ehliyet_no": "A1234567",
+            "telefon": ""
+        },
+        {
+            "kullanici_id": "U02",
+            "ad": "Ayşe Demir",
+            "ehliyet_no": "B9876543",
+            "telefon": ""
+        }
+    ],
+    "kiralamalar": [],
+    "odemeler": [],
+    "bakimlar": [],
+    "counters": {
+        "kid": 1,
+        "oid": 1,
+        "bid": 1
+    }
+}
